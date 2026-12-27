@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Verdant" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/verdant_dark_bg</item>
+        <item name="android:statusBarColor">@color/verdant_dark_bg</item>
+        <item name="android:navigationBarColor">@color/verdant_dark_bg</item>
+    </style>
+
+    <style name="Theme.Verdant.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/verdant_dark_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Verdant</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verdant_dark_bg">#07130F</color>
+    <color name="verdant_deep_forest">#073B2B</color>
+    <color name="verdant_dark_green">#0B5138</color>
+    <color name="verdant_emerald">#168A58</color>
+    <color name="verdant_soft_green">#B8E6C8</color>
+    <color name="verdant_white">#FFFFFF</color>
+</resources>

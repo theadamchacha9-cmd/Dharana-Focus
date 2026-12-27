@@ -1,0 +1,4 @@
+-keepclassmembers class com.verdant.focus.data.model.** { *; }
+-keepclassmembers class com.verdant.focus.data.db.** { *; }
+-keepattributes *Annotation*, Signature
+-dontwarn com.google.gson.**
