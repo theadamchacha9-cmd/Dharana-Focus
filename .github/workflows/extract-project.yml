@@ -28,8 +28,7 @@ jobs:
 
           test -d /tmp/dharana-import/VerdantApp
 
-          cp -a /tmp/dharana-import/VerdantApp/. 
-          rm -f .github/workflows/build-apk.yml
+          rsync -a --exclude='.github/' /tmp/dharana-import/VerdantApp/ ./
           rm -f "$ARCHIVE"
 
       - name: Commit extracted files
